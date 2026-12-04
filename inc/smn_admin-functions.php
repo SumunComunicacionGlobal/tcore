@@ -17,9 +17,6 @@ function smn_page_group_column_styles() {
 	}
 	?>
 	<style>
-		td.taxonomy-grupo_paginas:has(> a) {
-			font-size: 0;
-		}
 		td.taxonomy-grupo_paginas > a {
 			display: block;
 			font-size: 13px;
