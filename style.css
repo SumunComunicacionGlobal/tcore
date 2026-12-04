@@ -763,6 +763,7 @@ a.stretched-link, .stretched-link > a,
 [class*=is-style-card] .wp-block-heading a {
   position: initial !important;
   color: var(--wp--preset--color--foreground);
+  text-decoration: none;
 }
 a.stretched-link::after, .stretched-link > a::after,
 [class*=is-style-card] .wp-block-post-title a::after,
