@@ -1,7 +1,8 @@
 @use '../abstracts/mixins' as *;
 
 a.stretched-link, .stretched-link > a,
-[class*="is-style-card"] .wp-block-post-title a {
+[class*="is-style-card"] .wp-block-post-title a,
+[class*="is-style-card"] .wp-block-heading a {
     position: initial !important;
     color: var(--wp--preset--color--foreground);
 
