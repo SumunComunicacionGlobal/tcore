@@ -42,7 +42,11 @@ img.img-white {
     &,
     * { 
         animation-play-state: paused !important;
-
-        &.is-visible { animation-play-state: running !important; }
     }
+
+    &.is-visible,
+    &.is-visible * { 
+        animation-play-state: running !important; 
+    }
+
 }
