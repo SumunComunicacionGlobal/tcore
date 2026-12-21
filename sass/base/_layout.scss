@@ -196,8 +196,8 @@ body {
 
 .is-style-oversized-left {
 
-    width: calc(100% + 40px);
-    margin-left: -40px !important;
+    width: calc(100% + 60px);
+    margin-left: -60px !important;
     
     @media ($above-desktop) {
         width: calc(100% + 80px);
