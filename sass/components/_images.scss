@@ -37,3 +37,12 @@ img.img-white {
 .slick-slide .wp-block-image img {
     border-radius: var(--wp--custom--border-radius--1);
 }
+
+.svg-animado{
+    &,
+    * { 
+        animation-play-state: paused !important;
+
+        &.is-visible { animation-play-state: running !important; }
+    }
+}

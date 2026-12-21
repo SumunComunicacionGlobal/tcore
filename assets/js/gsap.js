@@ -66,3 +66,21 @@ const elements = document.querySelectorAll('.animated-number');
     });
   });
 
+document.addEventListener('DOMContentLoaded', function () {
+
+  gsap.utils.toArray('.svg-animado').forEach(function (svg) {
+    ScrollTrigger.create({
+      trigger: svg,
+      start: 'top 80%',   // arranca cuando el SVG llega al 80% de la pantalla
+      once: true,
+      onEnter: function () {
+        svg.classList.add('is-visible');
+      }
+    });
+  });
+
+  // Recalcula posiciones cuando terminan de cargar imágenes y fuentes
+  window.addEventListener('load', function () {
+    ScrollTrigger.refresh();
+  });
+});

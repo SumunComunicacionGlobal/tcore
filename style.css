@@ -868,7 +868,7 @@ a.stretched-link:hover::after, .stretched-link > a:hover::after,
   transition: transform 0.3s ease;
 }
 .wp-block-buttons .wp-block-button:not([class*=-with-arrow]) .wp-block-button__link:hover {
-  transform: translateX(0.5rem);
+  transform: translateX(0.25rem);
 }
 .wp-block-buttons .wp-block-button:not([class*=-with-arrow]) .wp-block-button__link:has(img) {
   display: flex;
@@ -889,7 +889,7 @@ a.stretched-link:hover::after, .stretched-link > a:hover::after,
 .wp-block-button.is-style-with-arrow .wp-block-button__link:hover::after,
 .wp-block-button.is-style-outline-with-arrow .wp-block-button__link:hover::after,
 .wp-block-query .wp-block-post a.wp-block-post-excerpt__more-link:hover::after {
-  transform: translateX(0.5rem);
+  transform: translateX(0.25rem);
 }
 .wp-block-button.is-style-with-arrow .wp-block-button__link:after,
 .wp-block-button.is-style-outline-with-arrow .wp-block-button__link:after,
@@ -973,6 +973,15 @@ img.img-white {
 
 .slick-slide .wp-block-image img {
   border-radius: var(--wp--custom--border-radius--1);
+}
+
+.svg-animado,
+.svg-animado * {
+  animation-play-state: paused !important;
+}
+.svg-animado.is-visible,
+.svg-animado *.is-visible {
+  animation-play-state: running !important;
 }
 
 .rank-math-breadcrumb,

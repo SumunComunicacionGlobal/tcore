@@ -4,7 +4,7 @@
 	transition: transform 0.3s ease;
 	
 	&:hover {
-		transform: translateX(.5rem);
+		transform: translateX(.25rem);
 	}
 
 	&:has(img) {
@@ -25,7 +25,7 @@
 	transition: 0.3s ease;
 
 	&:hover::after {
-		transform: translateX(.5rem);
+		transform: translateX(.25rem);
 	}
 
 	&:after {
