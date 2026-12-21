@@ -982,6 +982,9 @@ img.img-white {
 .svg-animado.is-visible, .svg-animado.is-visible * {
   animation-play-state: running !important;
 }
+.svg-animado video {
+  width: auto;
+}
 
 .rank-math-breadcrumb,
 .breadcrumb {
