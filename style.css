@@ -982,7 +982,7 @@ img.img-white {
 .svg-animado.is-visible, .svg-animado.is-visible * {
   animation-play-state: running !important;
 }
-.svg-animado video {
+.svg-animado .wp-block-video video {
   width: auto;
 }
 
