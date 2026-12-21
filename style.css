@@ -984,6 +984,7 @@ img.img-white {
 }
 .svg-animado .wp-block-video video {
   width: auto;
+  max-width: 100%;
 }
 
 .rank-math-breadcrumb,
