@@ -98,3 +98,16 @@ a.stretched-link, .stretched-link > a,
 .bg-blur {
     backdrop-filter: blur(8px);
 }
+
+@media ($below-mobile) {
+    .flex-first-on-mobile {
+        order: -10;
+        margin-top: 0 !important;
+    }
+    .flex-second-on-mobile {
+        order: -9;
+    }
+    .flex-third-on-mobile {
+        order: -8;
+    }
+}
