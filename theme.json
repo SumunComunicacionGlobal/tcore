@@ -359,6 +359,11 @@
 					"name": "Space 8 (6rem - 96px)",
 					"size": "6rem",
 					"slug": "80"
+				},
+				{
+					"name": "Space 9 (8rem - 128px)",
+					"size": "8rem",
+					"slug": "90"
 				}
 			],
 			"units": [
@@ -474,7 +479,7 @@
 				}
 			]
 		},
-		"useRootPaddingAwareAlignments": false
+		"useRootPaddingAwareAlignments": true
 	},
 	"styles": {
 		"blocks": {
