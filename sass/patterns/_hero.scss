@@ -42,3 +42,20 @@
 
     }
 }
+
+@media ($below-mobile) {
+
+    #hero {
+
+        .wp-block-cover__inner-container {
+            display: flex;
+            flex-direction: column-reverse;
+            gap: var(--wp--custom--layout--gap);
+
+            > *:last-child {
+                margin-top: 0 !important;
+            }
+        }
+
+    }
+}
